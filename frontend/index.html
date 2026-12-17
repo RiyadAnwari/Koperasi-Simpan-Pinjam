@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Informasi Koperasi Simpan Pinjam Karyawan PT ABC</title>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('root').innerHTML =
+          '<div style="font-family:system-ui,sans-serif;max-width:520px;margin:80px auto;padding:28px;border:1px solid #cbd5e1;border-radius:16px;background:#fff;box-shadow:0 10px 25px rgba(0,0,0,0.06);">' +
+          '<h2 style="margin:0 0 8px;color:#17345e;">Buka Aplikasi Melalui Server Lokal</h2>' +
+          '<p style="color:#475569;font-size:14px;line-height:1.6;">Berkas <code>frontend/index.html</code> tidak bisa dibuka langsung lewat <code>file://</code>. Silakan buka melalui alamat server:</p>' +
+          '<p style="margin:16px 0;"><a href="http://localhost:5173" style="display:inline-block;padding:10px 18px;background:#17345e;color:#fff;text-decoration:none;border-radius:10px;font-weight:600;margin-right:8px;">Buka http://localhost:5173</a>' +
+          '<a href="http://localhost:5000" style="display:inline-block;padding:10px 18px;background:#059669;color:#fff;text-decoration:none;border-radius:10px;font-weight:600;">Buka http://localhost:5000</a></p>' +
+          '<p style="color:#64748b;font-size:12px;">Atau klik dua kali berkas <strong>BUKA_APLIKASI.bat</strong> di folder proyek.</p></div>';
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
